@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Donde estan mis arboles",
+    "slug": "donde-estan-mis-arboles",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "arboles",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "es.us.dondeestasmisarboles"
+    },
+    "android": {
+      "package": "es.us.dondeestasmisarboles",
+      "adaptiveIcon": {
+        "backgroundColor": "#14532d"
+      },
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAQsWkZyQrGnuC5RPLwArA5P4lxafdFMok"
+        }
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Permitir acceso a la cámara para fotografiar árboles"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permitir acceso a la galería para seleccionar fotos de árboles"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Permitir acceso a la ubicación para reportar la posición de los árboles",
+          "locationAlwaysAndWhenInUsePermission": "Permitir acceso a la ubicación para reportar la posición de los árboles"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#14532d"
+        }
+      ],
+      "@sentry/react-native/expo",
+      "@sentry/react-native"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
